@@ -1,0 +1,96 @@
+\documentclass[10pt,a4paper]{ctexart}
+\usepackage{resume}
+
+\begin{document}
+
+{\raggedright
+  {\LARGE\bfseries\textcolor{themecolor}{曾锐}}\par\vspace{0.35em}
+  \small\color{themecolor}
+  \contactitem{\faPhone}{(+86) 187-1920-9912}\contactsep
+  \contactitem{\faUniversity}{深圳技术大学}\contactsep
+  \contactitem{\faGraduationCap}{计算机科学与技术}\contactsep\par
+  \contactitem{\faEnvelope}{\href{mailto:202300403107@stumail.sztu.edu.cn}{202300403107@stumail.sztu.edu.cn}}\contactsep
+  \contactitem{\faGithub}{\href{https://github.com/DedSecer}{github.com/DedSecer}}
+  \par
+}
+
+\vspace{2em}
+
+计算机科学与技术本科生，有软硬件编程的基础，了解常见的单片机信号通信协议及信号处理，熟悉 Linux 环境及基本的 Linux 系统管理，熟悉激光雷达 SLAM 建图及导航、ROS MoveIt 控制机械臂，了解计算机视觉技术、机器学习，能够针对复杂问题设计高效的解决方案。
+
+\section*{\faGraduationCap\hspace{0.4em}教育背景}
+
+\noindent\begin{minipage}[t]{0.12\textwidth}
+  \raggedleft 2023.09\\[0.25em]至今
+\end{minipage}%
+\hspace{0.75em}%
+\begin{minipage}[t]{0.05em}
+  \vspace{-0.85em}\rule{0.05em}{2.7em}
+\end{minipage}%
+\hspace{0.75em}%
+\begin{minipage}[t]{\dimexpr\textwidth-0.12\textwidth-1.5em-0.05em\relax}
+  \textbf{深圳技术大学} · 大数据与互联网学院 · 计算机科学与技术 · 本科\\[0.25em]
+  GPA: 3.48 / 4.5 · Rank: 前30\%
+\end{minipage}
+
+\section*{\faWrench\hspace{0.4em}专业技能和语言}
+
+\noindent\begin{tabularx}{\textwidth}{@{}>{\raggedleft\arraybackslash\bfseries}p{0.12\textwidth}@{\hspace{1.5em}}X@{}}
+编程语言 & Python, C, C++, Shell\\[0.25em]
+工具 & SSH, Git, Make, CMake, Tmux, Vim\\[0.25em]
+机器人控制 & ROS, SLAM, MoveIt, move-base\\[0.25em]
+机器人仿真 & NVIDIA Isaac, Gazebo, MuJoCo\\[0.25em]
+语言 & 英语 四、六级
+\end{tabularx}
+
+\section*{\faCog\hspace{0.4em}个人能力}
+
+\begin{arrowlist}
+  \item 熟悉 STM32 软硬件编程及嵌入式开发流程，了解常用的单片机通信协议（如 CAN、UART 等）。
+  \item 熟悉 Linux 开发环境、常用 Linux 开发工具的使用和基本的 Linux 系统管理。
+  \item 熟悉 ROS、MoveIt、SLAM 等有关机器人控制流程。
+  \item 了解机器学习、计算机视觉技术。
+\end{arrowlist}
+
+\section*{\faAward\hspace{0.4em}获奖情况}
+
+\entry{\textbf{IRCA2024 Sim2Real AXS}}{\textbf{一等奖}}{\resumeDate{2024 年 5 月}}
+\entry{\textbf{睿抗夺宝奇兵}}{\textbf{三等奖}}{\resumeDate{2024 年 8 月}}
+\entry{\textbf{中国计算机协会2024年技术马拉松}}{\textbf{三等奖}}{\resumeDate{2024 年 10 月}}
+\entry{\textbf{深圳技术大学工匠之星}}{\textbf{二等奖}}{\resumeDate{2024 年 11 月}}
+\entry{\textbf{深圳技术大学研究与创新奖}}{\textbf{一等奖}}{\resumeDate{2024 年 11 月}}
+\entry{\textbf{IRCA2025 Sim2Real}}{\textbf{二等奖}}{\resumeDate{2025 年 6 月}}
+
+\section*{\faCode\hspace{0.4em}项目经历}
+
+\entry{\projecttitle{RoboMaster 工程机器人}}{}{\resumeDate{}}
+\tech{STM32, C, ROS, MoveIt}
+
+参与学校 RoboMaster 战队的工程机器人的制作，通过自选电机组装机械臂，在单片机中通过 PID、数据滤波等算法控制电机，实现对机械臂的控制，并通过 ROS 中的 MoveIt 框架对机械臂的末端位置进行逆运动学解算，达到直接控制机械臂末端的效果。为了实现机械臂的直观控制以便完成任务，通过自制自定义控制器，完成机器人上机械臂的遥操作控制。
+
+\entry{\href{https://github.com/DedSecer/Imitate-All}{\textbf{DISCOVERSE-Sim2Real}}}{}{\resumeDate{}}
+\tech{ROS, Python, Imitation Learning}
+
+通过部署模仿学习的环境，在仿真环境中收集机器人的关节数据和相机数据，通过 ACT（Action Chunking Transformer）神经网络的方法进行模仿学习，控制机械臂的运动拿取指定物品。并且为了泛化学习能力，随机化仿真环境物品位置，以应对场景中的不同情况。
+
+\entry{\href{https://github.com/DedSecer/ICRA2024-Sim2Real-AXS}{\textbf{ICRA2024-Sim2Real}}}{}{\resumeDate{}}
+\tech{ROS, Python, SLAM, MoveIt, move-base, YOLO 神经网络}
+
+在仿真环境中部署算法控制机器人，结合机器人视觉和底盘、机械臂控制，完成整理橱柜桌面的任务，在仿真环境中完成任务后，将算法程序迁移到实际的机器人中，解决仿真与现实之间的差异，在现实环境中完成任务。
+
+\entry{\projecttitle{基于 RDK X5 的大语言模型 TTS 机械臂 VLA 端到端抓取方案}}{}{\resumeDate{}}
+\tech{Python, C, ROS, VLA}
+
+一种基于 RDK X5 边缘计算平台的多模态大语言模型驱动机械臂端到端抓取系统，旨在实现复杂语音指令下的人机交互与自主操作。系统采用 ASR + LangChain + VLM + TTS + 机械臂控制五级模块协同架构，通过语音识别获取用户自然语言指令，借助 LangChain 对指令进行结构化解析与任务编排，结合多模态大模型（VLM）实现图像理解与目标定位，并最终驱动机械臂执行抓取任务，TTS 模块完成语音反馈。
+
+\entry{\href{https://github.com/DedSecer/go1_navigation}{\textbf{go1 navigation}}}{}{\resumeDate{}}
+\tech{ROS, Python, SLAM}
+
+在宇树 GO1 机器狗上加装雷达，实现实时建图和避障的效果。
+
+\entry{\href{https://github.com/DedSecer/balance_car}{\textbf{单片机平衡小车}}}{}{\resumeDate{}}
+\tech{STM32, C}
+
+通过组装电机和 STM32 开发板，运用 PID 控制算法和数据滤波等算法，通过 LORA 模块远程通信，完成了一个可以由遥控器控制前后移动和转向的 2 轮平衡小车。
+
+\end{document}
