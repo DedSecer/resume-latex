@@ -42,12 +42,37 @@
   [\vspace{0.15em}\titlerule]
 \titlespacing*{\section}{0pt}{1.1em}{0.65em}
 
+\newcommand{\resumeName}[1]{{\LARGE\bfseries\textcolor{themecolor}{#1}}}
 \newcommand{\contactitem}[2]{\texttt{\textcolor{themecolor}{#1}\hspace{0.15em}#2}}
 \newcommand{\contactsep}{\hspace{0.5em}\textcolor{themecolor}{\textperiodcentered}\hspace{0.5em}}
 \newcommand{\resumeDate}[1]{\textcolor{dategray}{\small #1}}
 \newCJKfontfamily\cjkseriflight{Noto Serif CJK SC}[AutoFakeSlant=false]
 \newcommand{\tech}[1]{{\small\fontspec{IBM Plex Serif Light}\cjkseriflight #1}}
 \newcommand{\projecttitle}[1]{\textcolor{themecolor}{\textbf{#1}}}
+
+\newcommand{\resumeHeader}[2]{%
+  {\raggedright
+    \resumeName{#1}\par\vspace{0.35em}%
+    \small\color{themecolor}#2\par
+  }%
+  \vspace{1.2em}%
+}
+
+\newcommand{\educationentry}[2]{%
+  \needspace{3\baselineskip}%
+  \noindent\begin{minipage}[t]{0.12\textwidth}
+    \raggedleft #1
+  \end{minipage}%
+  \hspace{0.75em}%
+  \begin{minipage}[t]{0.05em}
+    \vspace{-0.85em}\rule{0.05em}{2.7em}
+  \end{minipage}%
+  \hspace{0.75em}%
+  \begin{minipage}[t]{\dimexpr\textwidth-0.12\textwidth-1.5em-0.05em\relax}
+    #2
+  \end{minipage}%
+  \par
+}
 
 \newcommand{\entry}[3]{%
   \needspace{3\baselineskip}%
