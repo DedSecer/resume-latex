@@ -10,7 +10,7 @@
   \contactitem{\faGraduationCap}{Computer Science and Technology}
 }
 
-\textbf{Fields of Interest:} Robotics, Embodied AI, Intelligent Systems, Human-Robot Interaction, Sim-to-Real Robotics
+\textbf{Fields of Interest:} Robotics, Embodied AI, Reinforcement Learning, Sim-to-Real, Human-Robot Interaction
 
 \section*{\faGraduationCap\hspace{0.4em}Education}
 
@@ -18,70 +18,84 @@
   \textbf{Shenzhen Technology University} · School of Artificial Intelligence · Computer Science and Technology · B.Eng.
 }
 
-\section*{\faCog\hspace{0.4em}Core Competencies}
+\section*{\faWrench\hspace{0.4em}Technical Skills}
 
 \begin{arrowlist}
-  \item \textbf{Robotics and Embodied AI Practice:} Experienced in developing robotic systems that integrate perception, control, planning, and real-world task execution.
-  \item \textbf{Sim-to-Real Deployment:} Participated in multiple robotics projects involving simulation training, physical robot deployment, system debugging, and performance improvement in real-world environments.
-  \item \textbf{Human-Robot Interaction and Intelligent Systems:} Built AI-driven interactive systems involving LLM/VLM integration, voice interaction, edge AI deployment, and device-cloud communication.
-  \item \textbf{Hardware-Software Integration:} Experienced in embedded development, motor control, sensor integration, camera-based perception, SLAM navigation, and robotic manipulation.
-  \item \textbf{Team Collaboration and Product-Oriented Engineering:} Worked in interdisciplinary teams and contributed to projects ranging from research prototypes to batch-produced educational robot products.
+  \item \textbf{Languages:} Python, C/C++
+  \item \textbf{Robotics \& AI:} ROS/ROS2, MoveIt, Isaac Gym/Sim, PyTorch, SLAM (Cartographer, FAST-LIO)
+  \item \textbf{Embedded \& Hardware:} ESP32, STM32, RDK X3/X5, Motor Control, Sensor Integration
+  \item \textbf{Tools \& Platforms:} Git, Docker, Linux, rosbridge
+\end{arrowlist}
+
+\section*{\faFile*\hspace{0.4em}Publications}
+
+\begin{arrowlist}
+  \item S. Luo\textsuperscript{*}, \textbf{R. Zeng\textsuperscript{*}}, J. Lyu, Q. Li. ``ATOM: A Training Framework for Humanoid Behavioral Foundation Models under Imperfect Data.'' Submitted to \textbf{NeurIPS 2026}. (\textsuperscript{*}Equal contribution, under review.)
+\end{arrowlist}
+
+\section*{\faFlask\hspace{0.4em}Research Experience}
+
+\projecttitle{Humanoid Whole-Body Control \hfill \resumeDate{2026 -- Present}}
+
+\begin{arrowlist}
+  \item Developed an end-to-end humanoid motion tracking pipeline integrating skeletal motion extraction, retargeting, RL-based policy training (AMP), simulation validation, and physical deployment.
+  \item Investigated robust humanoid motion tracking under imperfect data, building demonstrations connecting human motion input, simulation tracking, and Sim2Real transfer.
+  \item Work resulted in a co-first-author paper submitted to \textbf{NeurIPS 2026} (see Publications).
+\end{arrowlist}
+
+\projecttitle{Morphology-Aware Quadrupedal Locomotion · HKUST(GZ) \hfill \resumeDate{Feb. 2026 -- May 2026}}
+
+\begin{arrowlist}
+  \item Collaborated with senior researchers at HKUST(GZ) on reinforcement learning-based quadruped locomotion under embodiment uncertainty.
+  \item Focused on morphology adaptation through per-limb randomization, target-height conditioning, proprioceptive leg-length inference, and robustness evaluation across A1 simulations and Unitree Go2 hardware.
+\end{arrowlist}
+
+\section*{\faCode\hspace{0.4em}Project Experience}
+
+\projecttitle{\href{https://github.com/DedSecer/ICRA2024-Sim2Real-AXS}{ICRA 2024 Sim2Real Challenge} \hfill \resumeDate{2024}}
+
+\begin{arrowlist}
+  \item Developed a perception-and-control pipeline for a mobile manipulator, combining SLAM navigation, object detection, grasp pose prediction, and robotic manipulation.
+  \item Implemented localization, autonomous navigation, robotic arm inverse kinematics, and module integration; transferred the full stack from simulation to a physical robot.
+  \item Won \textbf{First Prize / 2nd Place} in the ICRA 2024 AgileX Sim2Real Challenge.
+\end{arrowlist}
+
+\projecttitle{STEM Education Robot Kit · Co-Founder \hfill \resumeDate{Dec. 2025 -- May 2026}}
+
+\begin{arrowlist}
+  \item Identified an unmet market need through interviews with STEM educators: existing products failed to integrate hardware assembly with real software programming; adopted ROS as the middleware to bridge low-level hardware control and high-level software education.
+  \item Designed a robot kit paired with a custom web visual programming platform to lower the learning barrier for students while preserving exposure to real robotics frameworks.
+  \item Drove the product from prototype to production: built early prototypes, collected educator feedback, validated at industry expos, and iterated on usability and curriculum fit.
+  \item Delivered a commercially viable product now \textbf{deployed to institutions in multiple cities nationwide}, completing the full journey from pain point discovery to market deployment.
+\end{arrowlist}
+
+\projecttitle{Cathay Pacific Hackathon 2025 --- Captain Milo \hfill \resumeDate{Nov. 2025}}
+
+\begin{arrowlist}
+  \item Attended industry masterclasses at \textbf{Google, Microsoft, Alibaba, and HAECO} on AI/ML, aviation operations, and product innovation.
+  \item Served as Tech Lead for a 5-person team; built an edge-AI companion device for unaccompanied children on flights, featuring a hybrid cloud-edge architecture on RDK X5.
+  \item Designed the LLM interaction pipeline with multilingual ASR/TTS (Cantonese, English, Mandarin), emotion-adaptive dialogue, real-time parental alerts via MQTT, and a crew monitoring dashboard.
+  \item Delivered a working live demo with 3D-printed prototype in a 48-hour sprint; \textbf{Finalist (Top 20 / 100+ teams)}.
+\end{arrowlist}
+
+\projecttitle{RoboMaster Engineering Robot \hfill \resumeDate{2024 -- 2025}}
+
+\begin{arrowlist}
+  \item Developed a robotic manipulator for the university RoboMaster engineering robot, implementing inverse kinematics and end-effector control through ROS and MoveIt.
+  \item Designed a custom teleoperation controller for intuitive manipulation during competition tasks.
+  \item Competed in \textbf{RoboMaster University Championship} (founded by \textbf{DJI}), a large-scale multi-robot confrontation competition among 400+ university teams.
 \end{arrowlist}
 
 \section*{\faAward\hspace{0.4em}Awards}
 
-\awardentry{RoboMaster University Sim2Real Challenge}{Second Prize}{\resumeDate{May 2024}}
 \awardentry{ICRA 2024 AgileX Sim2Real Challenge}{First Prize}{\resumeDate{May 2024}}
 \awardentry{ICRA 2025 Sim2Real Challenge}{Second Prize}{\resumeDate{Jun. 2025}}
+\awardentry{RoboMaster University Sim2Real Challenge}{Second Prize}{\resumeDate{May 2024}}
 \awardentry{2025 RoboMaster University Championship}{Third Prize}{\resumeDate{Aug. 2025}}
-\awardentry{2025 RoboMaster University Championship Engineering Robot Group}{Third Prize}{\resumeDate{Aug. 2025}}
+\awardentry{2025 RoboMaster University Championship Engineering Robot}{Third Prize}{\resumeDate{Aug. 2025}}
 \awardentry{China Computer Federation 2024 Tech Marathon}{Third Prize}{\resumeDate{Oct. 2024}}
 \awardentry{RAICOM Treasure Hunt}{Third Prize}{\resumeDate{Aug. 2024}}
 
-\section*{\faCode\hspace{0.4em}Project Experience}
 
-\projecttitle{Humanoid Whole-Body Control}
-
-\textbf{Project Description:} Participated in a humanoid whole-body control project that converts human motion videos into robot motion data and trains humanoid robots to reproduce human movements through motion retargeting and reinforcement learning.
-
-\textbf{Selected Contributions \& Outcomes:}
-\begin{arrowlist}
-  \item Contributed to an humanoid motion tracking pipeline, connecting human skeletal motion extraction, robot retargeting, policy training, simulation validation, and real-world humanoid execution.
-  \item Explored robust humanoid motion tracking under imperfect human motion data and helped build demonstrations connecting human motion input, simulation tracking, and real robot deployment.
-  \item Co-first author of a related research paper submitted to \textbf{NeurIPS 2026} and currently under review..
-\end{arrowlist}
-
-\projecttitle{\href{https://github.com/DedSecer/ICRA2024-Sim2Real-AXS}{ICRA 2024 Sim2Real Challenge}}
-
-\textbf{Project Description:} Developed an integrated perception and control system for a mobile manipulator, combining SLAM-based navigation, object detection, grasp pose prediction, and robotic manipulation for autonomous task execution in both simulation and real-world environments.
-
-\textbf{Selected Contributions \& Outcomes:}
-\begin{arrowlist}
-  \item Contributed to SLAM-based localization, autonomous navigation, robotic arm inverse kinematics, and manipulation module integration.
-  \item Participated in grasp pose prediction integration, task-level execution, and sim-to-real transfer of the system to a physical robot.
-  \item Successfully supported real-world autonomous manipulation tasks and won \textbf{First Prize / 2nd Place} in the ICRA 2024 Sim2Real Challenge.
-\end{arrowlist}
-
-\projecttitle{STEM Education Robot Kit}
-
-\textbf{Project Description:} Collaborated on the development of a STEM educational robot kit integrating camera perception, AprilTag localization, path planning visualization, pallet pickup, and placement functions for hands-on robotics education.
-
-\textbf{Selected Contributions \& Outcomes:}
-\begin{arrowlist}
-  \item Participated in hardware-software integration, including camera-based perception, AprilTag localization and alignment, robot pose visualization, and planned path display.
-  \item Helped implement pallet pickup and placement tasks, and supported robot assembly, testing, iteration, and user-oriented improvement.
-  \item Helped transform the robot from a prototype into a \textbf{batch-produced educational product} later deployed and sold to student users.
-\end{arrowlist}
-
-\projecttitle{Cathay Hackathon --- AI Companion for Unaccompanied Children}
-
-\textbf{Project Description:} Built an edge-AI companion prototype for unaccompanied children during air travel, supporting multimodal sensing, voice interaction, AI dialogue, and device-cloud communication.
-
-\textbf{Selected Contributions \& Outcomes:}
-\begin{arrowlist}
-  \item Focused on the edge AI architecture and LLM interaction pipeline, including online/offline voice interaction workflow design.
-  \item Integrated multimodal sensing modules such as attitude sensing and non-contact biometric sensing, and supported device-to-parent communication.
-  \item Built a functional prototype within a hackathon setting and applied LLM-based interaction to a real human-centered scenario.
-\end{arrowlist}
 
 \end{document}

@@ -10,79 +10,92 @@
   \contactitem{\faGraduationCap}{计算机科学与技术}
 }
 
-\textbf{研究兴趣：} 机器人学、具身智能、智能系统、人机交互、机器人 Sim-to-Real
+\textbf{研究兴趣：} 机器人学、具身智能、强化学习、Sim-to-Real、人机交互
 
 \section*{\faGraduationCap\hspace{0.4em}教育背景}
 
 \educationentry{2023.09\\[0.25em]至今}{%
-  \textbf{深圳技术大学}\par
-  人工智能学院 · 计算机科学与技术 · 工学学士
+  \textbf{深圳技术大学} · 人工智能学院 · 计算机科学与技术 · 工学学士
 }
 
-\section*{\faCog\hspace{0.4em}核心能力}
+\section*{\faWrench\hspace{0.4em}专业技能}
 
 \begin{arrowlist}
-  \item \textbf{机器人与具身智能实践：} 具备融合感知、控制、规划与真实任务执行的机器人系统开发经验。
-  \item \textbf{Sim-to-Real 部署：} 参与多个机器人项目，覆盖仿真训练、实体机器人部署、系统调试以及真实环境中的性能改进。
-  \item \textbf{人机交互与智能系统：} 构建过基于 AI 的交互系统，涉及 LLM/VLM 集成、语音交互、边缘 AI 部署和端云通信。
-  \item \textbf{软硬件集成：} 具备嵌入式开发、电机控制、传感器集成、相机感知、SLAM 导航和机械臂操作经验。
-  \item \textbf{团队协作与产品化工程：} 在跨学科团队中参与从研究原型到批量生产教育机器人产品的项目开发。
+  \item \textbf{编程语言：} Python, C/C++
+  \item \textbf{机器人与 AI：} ROS/ROS2, MoveIt, Isaac Gym/Sim, PyTorch, SLAM (Cartographer, FAST-LIO)
+  \item \textbf{嵌入式与硬件：} ESP32, STM32, RDK X3/X5, 电机控制, 传感器集成
+  \item \textbf{工具与平台：} Git, Docker, Linux, rosbridge
+\end{arrowlist}
+
+\section*{\faFile*\hspace{0.4em}发表论文}
+
+\begin{arrowlist}
+  \item S. Luo\textsuperscript{*}, \textbf{R. Zeng\textsuperscript{*}}, J. Lyu, Q. Li. ``ATOM: A Training Framework for Humanoid Behavioral Foundation Models under Imperfect Data.'' Submitted to \textbf{NeurIPS 2026}. (\textsuperscript{*}共同第一作者，在审。)
+\end{arrowlist}
+
+\section*{\faFlask\hspace{0.4em}科研经历}
+
+\projecttitle{人形机器人全身控制 \hfill \resumeDate{2026 -- 至今}}
+
+\begin{arrowlist}
+  \item 开发了端到端的人形机器人运动跟踪管线，集成了人体骨骼运动提取、动作重定向、基于强化学习的策略训练 (AMP)、仿真验证及物理部署。
+  \item 研究了不完美数据下的鲁棒人形运动跟踪，构建了连接人体动作输入、仿真跟踪和 Sim2Real 迁移的演示系统。
+  \item 研究成果形成了一篇共同第一作者论文，已投稿至 \textbf{NeurIPS 2026}（详见发表论文）。
+\end{arrowlist}
+
+\projecttitle{结构感知四足机器人运动 · 香港科技大学（广州） \hfill \resumeDate{2026.02 -- 2026.05}}
+
+\begin{arrowlist}
+  \item 与港科大（广州）资深研究员合作，研究具身不确定性下基于强化学习的四足机器人运动。
+  \item 专注于通过单肢随机化、目标高度条件化、本体感受腿长推断以及在 A1 仿真和宇树 Go2 硬件上的鲁棒性评估来实现结构自适应。
+\end{arrowlist}
+
+\section*{\faCode\hspace{0.4em}项目经历}
+
+\projecttitle{\href{https://github.com/DedSecer/ICRA2024-Sim2Real-AXS}{ICRA 2024 Sim2Real 挑战赛} \hfill \resumeDate{2024}}
+
+\begin{arrowlist}
+  \item 针对移动操作机（复合机器人）开发了感知与控制管线，结合了 SLAM 导航、目标检测、抓取位姿预测和机械臂自主操作。
+  \item 实现了定位、自主导航、机械臂逆运动学及模块集成；将完整软件栈从仿真环境无缝迁移至实体机器人。
+  \item 荣获 ICRA 2024 AgileX Sim2Real 挑战赛\textbf{一等奖 / 第二名}。
+\end{arrowlist}
+
+\projecttitle{STEM 教育机器人套件 · 联合创始人 \hfill \resumeDate{2025.12 -- 2026.05}}
+
+\begin{arrowlist}
+  \item 通过访谈 STEM 教育工作者发现了未被满足的市场需求：现有产品未能将硬件组装与真实的软件编程深度结合；采用 ROS 作为中间件，桥接底层硬件控制与上层软件教育。
+  \item 设计了机器人套件并配套开发了定制化的网页端图形化编程平台，在降低学生学习门槛的同时，保留了对真实机器人框架的接触。
+  \item 推动产品从原型走向生产：构建早期原型、收集教育工作者反馈、在行业展会上进行验证，并针对易用性和课程契合度进行迭代。
+  \item 交付了具备商业可行性的产品，目前已\textbf{在全国多个城市的教育机构部署使用}，完成了从痛点发现到市场落地的完整闭环。
+\end{arrowlist}
+
+\projecttitle{国泰航空黑客松 2025 --- Captain Milo \hfill \resumeDate{2025.11}}
+
+\begin{arrowlist}
+  \item 参加了\textbf{谷歌、微软、阿里巴巴和港机集团 (HAECO)}举办的行业大师课，学习 AI/ML、航空运营和产品创新。
+  \item 担任 5 人团队的技术负责人；为无成人陪伴登机的儿童开发了一款边缘 AI 陪伴设备，在地平线旭日 RDK X5 上构建了云边端协同架构。
+  \item 设计了 LLM 交互管线，集成多语言 ASR/TTS（粤语、英语、普通话）、情感自适应对话、基于 MQTT 的实时家长提醒，以及机组人员监控仪表盘。
+  \item 在 48 小时极速黑客松中交付了包含 3D 打印原型的可运行现场演示；荣获\textbf{决赛入围奖（Top 20 / 100+ 支队伍）}。
+\end{arrowlist}
+
+\projecttitle{RoboMaster 工程机器人 \hfill \resumeDate{2024 -- 2025}}
+
+\begin{arrowlist}
+  \item 为学校 RoboMaster 工程机器人开发了机械臂控制系统，利用 ROS 和 MoveIt 实现了逆运动学及末端执行器控制。
+  \item 设计了定制化的遥操作控制器，在比赛任务中实现直观高效的机械臂操作。
+  \item 参加了由\textbf{大疆创新 (DJI)}发起并主办的 \textbf{RoboMaster 机甲大师高校系列赛}，这是一项吸引了 400 多所高校参与的大型多机器人对抗赛事。
 \end{arrowlist}
 
 \section*{\faAward\hspace{0.4em}获奖情况}
 
+\awardentry{ICRA 2024 AgileX Sim2Real 挑战赛}{一等奖}{\resumeDate{2024 年 5 月}}
+\awardentry{ICRA 2025 Sim2Real 挑战赛}{二等奖}{\resumeDate{2025 年 6 月}}
 \awardentry{RoboMaster 高校联盟赛 Sim2Real 挑战赛}{二等奖}{\resumeDate{2024 年 5 月}}
-\awardentry{ICRA 2024 AgileX Sim2Real Challenge}{一等奖}{\resumeDate{2024 年 5 月}}
-\awardentry{ICRA 2025 Sim2Real Challenge}{二等奖}{\resumeDate{2025 年 6 月}}
-\awardentry{2025 RoboMaster 高校机器人联盟赛}{二等奖}{\resumeDate{2025 年 8 月}}
-\awardentry{2025 RoboMaster 高校机器人联盟赛工程机器人组}{三等奖}{\resumeDate{2025 年 8 月}}
+\awardentry{2025 RoboMaster 机甲大师高校系列赛}{三等奖}{\resumeDate{2025 年 8 月}}
+\awardentry{2025 RoboMaster 机甲大师高校系列赛工程机器人}{三等奖}{\resumeDate{2025 年 8 月}}
 \awardentry{中国计算机学会 2024 技术马拉松}{三等奖}{\resumeDate{2024 年 10 月}}
-\awardentry{睿抗夺宝奇兵}{三等奖}{\resumeDate{2024 年 8 月}}
+\awardentry{睿抗机器人开发者大赛 (RAICOM) 夺宝奇兵}{三等奖}{\resumeDate{2024 年 8 月}}
 
-\section*{\faCode\hspace{0.4em}项目经历}
 
-\projecttitle{人形机器人全身控制}
-
-\textbf{项目描述：} 参与人形机器人全身控制项目，将人体动作视频转换为机器人运动数据，并通过动作重定向与强化学习训练人形机器人复现人体动作。
-
-\textbf{主要贡献与成果：}
-\begin{arrowlist}
-  \item 参与人形机器人运动跟踪流程建设，连接人体骨骼运动提取、机器人动作重定向、策略训练、仿真验证和实体人形机器人执行。
-  \item 探索在不完美人体动作数据下的鲁棒人形运动跟踪，协助构建从人体动作输入、仿真跟踪到实体机器人部署的演示流程。
-  \item 作为相关研究论文共同第一作者，论文已投稿 \textbf{NeurIPS 2026}，目前处于审稿阶段。
-\end{arrowlist}
-
-\projecttitle{\href{https://github.com/DedSecer/ICRA2024-Sim2Real-AXS}{ICRA 2024 Sim2Real Challenge}}
-
-\textbf{项目描述：} 为移动机械臂开发一体化感知与控制系统，结合基于 SLAM 的导航、目标检测、抓取位姿预测和机械臂操作，在仿真与真实环境中完成自主任务执行。
-
-\textbf{主要贡献与成果：}
-\begin{arrowlist}
-  \item 参与基于 SLAM 的定位、自主导航、机械臂逆运动学以及操作模块集成。
-  \item 参与抓取位姿预测集成、任务级执行流程，以及系统从仿真到实体机器人的迁移。
-  \item 支撑真实环境下的自主操作任务，并获得 ICRA 2024 Sim2Real Challenge \textbf{一等奖 / 第二名}。
-\end{arrowlist}
-
-\projecttitle{STEM 教育机器人套件}
-
-\textbf{项目描述：} 协作开发 STEM 教育机器人套件，集成相机感知、AprilTag 定位、路径规划可视化、货盘拾取和放置等功能，用于实践型机器人教育。
-
-\textbf{主要贡献与成果：}
-\begin{arrowlist}
-  \item 参与软硬件集成，包括基于相机的感知、AprilTag 定位与对齐、机器人位姿可视化以及规划路径显示。
-  \item 协助实现货盘拾取与放置任务，并支持机器人装配、测试、迭代和面向用户的改进。
-  \item 推动机器人从原型转化为后续面向学生用户部署和销售的\textbf{批量生产教育产品}。
-\end{arrowlist}
-
-\projecttitle{国泰黑客松 --- 面向无陪儿童的 AI 陪伴设备}
-
-\textbf{项目描述：} 构建面向无陪儿童航空旅行场景的边缘 AI 陪伴原型，支持多模态感知、语音交互、AI 对话和端云通信。
-
-\textbf{主要贡献与成果：}
-\begin{arrowlist}
-  \item 负责边缘 AI 架构和 LLM 交互流程，包括在线 / 离线语音交互工作流设计。
-  \item 集成姿态感知、非接触式生物特征感知等多模态传感模块，并支持设备与家长端通信。
-  \item 在黑客松场景中完成可运行原型，将基于 LLM 的交互能力应用到真实的人本场景中。
-\end{arrowlist}
 
 \end{document}
